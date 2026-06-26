@@ -1,7 +1,7 @@
 {
   "name": "zag-digital",
   "productName": "ZAG Digital",
-  "version": "1.0.8",
+  "version": "1.0.0",
   "description": "ZAG Digital Desktop Application",
   "main": "main.js",
   "scripts": {
