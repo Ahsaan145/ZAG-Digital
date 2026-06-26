@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZAG Digital</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>ZAG Digital</h2>
+
+        <!-- Add Student Form -->
+        <div class="form-group">
+
+            <input type="text" id="name" placeholder="Enter Student Name">
+
+            <input type="text" id="course" placeholder="Enter Course Name">
+
+            <button class="save-btn" onclick="saveStudent()">
+                Save Student
+            </button>
+
+        </div>
+
+        <!-- Students List -->
+        <div class="students-box">
+
+            <h3>Students List</h3>
+
+            <ul id="students">
+
+            </ul>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ========================= -->
+    <!-- Edit Student Modal -->
+    <!-- ========================= -->
+
+    <div id="editModal" class="modal">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h3>Edit Student</h3>
+
+                <button class="close-btn" onclick="closeModal()">
+                    ✕
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <input type="text" id="editName" placeholder="Student Name">
+
+                <input type="text" id="editCourse" placeholder="Course Name">
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button class="update-btn" onclick="updateStudent()">
+                    Update Student
+                </button>
+
+                <button class="cancel-btn" onclick="closeModal()">
+                    Cancel
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ========================= -->
+    <!-- Delete Confirmation Modal -->
+    <!-- ========================= -->
+
+    <div id="deleteModal" class="modal">
+
+        <div class="modal-content small">
+
+            <h3 style="margin-bottom: 10px;">Delete Student</h3>
+
+            <p>
+                Are you sure you want to delete this student?
+            </p>
+
+            <div class="modal-footer">
+
+                <button class="delete-btn" onclick="confirmDelete()">
+                    Delete
+                </button>
+
+                <button class="cancel-btn" onclick="closeDeleteModal()">
+                    Cancel
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Toast Message -->
+
+    <div id="toast"></div>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
