@@ -1,11 +1,13 @@
 {
   "name": "zag-digital",
   "productName": "ZAG Digital",
-  "version": "1.0.1",
+  "version": "1.0.7",
   "description": "ZAG Digital Desktop Application",
   "main": "main.js",
   "scripts": {
-    "start": "electron ."
+    "start": "electron .",
+    "dist": "electron-builder",
+    "release": "electron-builder --publish always"
   },
   "keywords": [
     "zag",
@@ -29,7 +31,8 @@
       {
         "provider": "github",
         "owner": "Ahsaan145",
-        "repo": "ZAG-Digital"
+        "repo": "ZAG-Digital",
+        "releaseType": "release"
       }
     ]
   },
