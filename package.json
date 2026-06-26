@@ -30,7 +30,7 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "Ahsaan145",
+        "owner": "ZAG-Digital-Official",
         "repo": "ZAG-Digital",
         "releaseType": "release"
       }
